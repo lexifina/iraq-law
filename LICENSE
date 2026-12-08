@@ -18,6 +18,16 @@ with the proviso that such a collection is protected where it is distinguished b
 personal effort. The text here follows the Gazette; it adds no selection or arrangement of its own beyond one file per
 article. Source for the Act: https://ar.wikisource.org/ (Law no. 3 of 1971).
 
+Court decisions (الأحكام/): decisions of the Federal Supreme Court, the Federal Court of Cassation and the federal
+courts of appeal sitting in cassation. The courts' own sites (www.iraqfsc.iq, www.hjc.iq) do not answer
+automated requests, so every decision is a secondary copy, marked as such on its commit: the Higher
+Judicial Council's decision pages and the Federal Supreme Court's PDFs as captured by the Internet Archive
+or Common Crawl (open data, https://commoncrawl.org/terms-of-use), and decisions quoted by mohamah.net
+with their number and day. Judicial decisions are official documents outside copyright protection (Iraq
+Copyright Law no. 3 of 1971, Article 6(3), quoted above). Spacing is normalised; the wording is unchanged.
+Personal-status, juvenile, sexual-offence, honour and family decisions are not published. No court
+endorses this repository.
+
 The arrangement of this repository, its tables, commit messages and tools are by Lexifina and may be reused under the
 Creative Commons Attribution 4.0 International licence (https://creativecommons.org/licenses/by/4.0/). This repository is
 not legal advice and not an official publication.
