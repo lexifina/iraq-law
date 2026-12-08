@@ -11,7 +11,7 @@ The law of Iraq as a git history: one file per provision, one commit per version
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Iraq's national law, which global-law reads at `iraq/national/acts/`.
 
-**What is in it now:** the Constitution of 2005 (145 provisions); 1,804 federal laws, regulations, instructions and decisions from 1926 to 2021 (secondary copies from the Iraqi Local Governance Law Library); 300 issues of al-Waqa'i al-Iraqiya (2008-2026) with 282 instruments split out of them; 479 laws and law-decisions of the Kurdistan Region (1992-2022); and 2,185 court decisions. The Civil Code and the Penal Code are here only through their amending laws. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
+**What is in it now:** the Constitution of 2005 (145 provisions); 1,804 federal laws, regulations, instructions and decisions from 1926 to 2021 (secondary copies from the Iraqi Local Governance Law Library); 300 issues of al-Waqa'i al-Iraqiya (2008-2026) with 282 instruments split out of them; 479 laws and law-decisions of the Kurdistan Region (1992-2022); and 2,185 court decisions. The Civil Code (consolidated through Law 25 of 2007; 5 of its 127 database pages are missing) and the Penal Code (consolidated through Order 3 of 2004) are here, as secondary copies of the Higher Judicial Council's legislation database. [`STRUCTURE.md`](STRUCTURE.md) sets out the folders; [`REPRODUCE.md`](REPRODUCE.md) says how the first files were made.
 
 Each act is a folder with one file per provision and one paragraph per line: `الدستور/art-001.md` is Article 1 and `الدستور/preamble.md` the preamble.
 
